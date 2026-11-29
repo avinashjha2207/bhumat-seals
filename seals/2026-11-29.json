@@ -1,0 +1,10 @@
+{
+  "day": "2026-11-29",
+  "polls": 26,
+  "lokmat_votes": 10758,
+  "janmat_ballots": 12540,
+  "janmat_receipts": 12540,
+  "seal": "eb62b93d25605330f775d2b3f073c4db87e27d815f7022eb590d5ddfab3683c5",
+  "previous_seal": "5cf3d9a4f984acdef92f4d613a6b31511fca0986d001972d8e05a6776d3d1e5b",
+  "code_version": "seal v2"
+}
